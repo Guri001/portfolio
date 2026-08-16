@@ -2,13 +2,25 @@
 
 import { motion } from "framer-motion";
 import { skills, sectionCopy } from "@/lib/content";
-import { Code, Wrench, Brain } from "lucide-react";
+import {
+  Code,
+  Wrench,
+  Brain,
+  Layers,
+  Database,
+  Cloud,
+  type LucideIcon,
+} from "lucide-react";
 
-const iconMap: Record<string, typeof Code> = {
-  Programming: Code,
-  "Technologies / Frameworks / Dev Tools": Wrench,
-  "Core Competencies": Brain,
-};
+/** Icons selectable from `skills[].icon` in lib/content.ts. */
+const iconMap = {
+  code: Code,
+  layers: Layers,
+  database: Database,
+  wrench: Wrench,
+  brain: Brain,
+  cloud: Cloud,
+} satisfies Record<string, LucideIcon>;
 
 export function SkillsSection() {
   return (
@@ -24,7 +36,7 @@ export function SkillsSection() {
 
       <div className="grid gap-6 md:grid-cols-2">
         {skills.map((category, i) => {
-          const Icon = iconMap[category.category] || Code;
+          const Icon = iconMap[category.icon] ?? Code;
           return (
             <motion.div
               key={category.category}

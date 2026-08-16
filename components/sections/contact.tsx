@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { profile, sectionCopy } from "@/lib/content";
-import { Mail, Phone, MapPin, Copy, Check } from "lucide-react";
+import { Mail, Phone, MapPin, Copy, Check, Code2 } from "lucide-react";
 import { LinkedinIcon, GithubIcon } from "@/components/icons";
 import { useState } from "react";
 
@@ -19,7 +19,13 @@ const links = [
     href: profile.github,
     icon: GithubIcon,
   },
-];
+  {
+    label: "LeetCode",
+    value: profile.leetcode,
+    href: profile.leetcode,
+    icon: Code2,
+  },
+].filter((link) => link.href);
 
 export function ContactSection() {
   const [copied, setCopied] = useState<string | null>(null);

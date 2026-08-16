@@ -46,9 +46,9 @@ export function EducationSection() {
                 <span className="rounded-full bg-muted px-3 py-1">
                   {education.location}
                 </span>
-                {education.cgpa && (
+                {education.grade && (
                   <span className="rounded-full bg-accent/10 px-3 py-1 font-semibold text-accent">
-                    CGPA {education.cgpa}
+                    {education.grade}
                   </span>
                 )}
               </div>

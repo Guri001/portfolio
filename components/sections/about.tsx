@@ -3,14 +3,15 @@
 import { motion } from "framer-motion";
 import { profile, summary } from "@/lib/content";
 import { asset } from "@/lib/asset";
-import { MapPin, Mail, Download } from "lucide-react";
+import { MapPin, Mail, Download, Code2 } from "lucide-react";
 import { LinkedinIcon, GithubIcon } from "@/components/icons";
 
 const quickLinks = [
   { icon: Mail, label: "Email", href: `mailto:${profile.email}` },
   { icon: LinkedinIcon, label: "LinkedIn", href: profile.linkedin },
   { icon: GithubIcon, label: "GitHub", href: profile.github },
-];
+  { icon: Code2, label: "LeetCode", href: profile.leetcode },
+].filter((link) => link.href);
 
 const initials = profile.name
   .split(" ")

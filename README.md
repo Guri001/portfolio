@@ -63,8 +63,9 @@ Almost everything lives in one file — **[`lib/content.ts`](lib/content.ts)**. 
 | Name, role, location, email, social links | `profile` |
 | Header logo text | `profile.shortName` |
 | Bio paragraphs and the four metric cards | `summary` |
-| Jobs, projects, tech, outcomes | `experiences` |
-| Skill groups | `skills` |
+| Jobs, work projects, tech, outcomes | `experiences` |
+| Side projects, with live + repo links | `projects` |
+| Skill groups (each picks an icon by name) | `skills` |
 | Degree and achievements | `education`, `achievements` |
 | "Beyond the Code" cards | `hobbies` |
 | Sidebar card subtitles | `sectionCopy` |
@@ -74,6 +75,8 @@ Optional assets — drop the file in `public/` and reference it by filename:
 - **Photo:** set `profile.headshot` (e.g. `"headshot.png"`). Leave `""` to show your initials instead.
 - **Resume:** set `profile.resume` (e.g. `"Gurvinder_Singh_Resume.pdf"`). Leave `""` to hide the download button.
 - **Phone:** leave `profile.phone` as `""` to hide it from the About and Contact sections.
+- **LeetCode:** leave `profile.leetcode` as `""` to drop it from the quick links and Contact list.
+- **Grade:** leave `education.grade` as `""` to hide the grade pill.
 
 Colors and theme tokens live in [`app/globals.css`](app/globals.css).
 

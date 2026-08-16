@@ -6,6 +6,7 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import { SectionCard } from "@/components/section-card";
 import { AboutSection } from "@/components/sections/about";
 import { ExperienceSection } from "@/components/sections/experience";
+import { ProjectsSection } from "@/components/sections/projects";
 import { SkillsSection } from "@/components/sections/skills";
 import { EducationSection } from "@/components/sections/education";
 import { HobbiesSection } from "@/components/sections/hobbies";
@@ -14,6 +15,7 @@ import { profile, sectionCopy } from "@/lib/content";
 import {
   User,
   Briefcase,
+  FolderGit2,
   Wrench,
   GraduationCap,
   Music,
@@ -36,6 +38,14 @@ const sections = [
     subtitle: sectionCopy.experience.subtitle,
     icon: Briefcase,
     component: ExperienceSection,
+  },
+  {
+    id: "projects",
+    title: "Projects",
+    shortTitle: "Projects",
+    subtitle: sectionCopy.projects.subtitle,
+    icon: FolderGit2,
+    component: ProjectsSection,
   },
   {
     id: "skills",
