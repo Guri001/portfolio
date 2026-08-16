@@ -1,4 +1,4 @@
-# Gurvinder Singh — Portfolio
+# Gurvinder Singh - Portfolio
 
 A modern, responsive personal portfolio built with **Next.js 16 (App Router)**, **TypeScript**, **Tailwind CSS v4**, and **Framer Motion**. Exports to a fully static site and deploys to GitHub Pages.
 
@@ -8,13 +8,13 @@ A modern, responsive personal portfolio built with **Next.js 16 (App Router)**, 
 
 ## Features
 
-- **Dashboard layout** — navigation cards on the left switch the detail panel in the centre (desktop).
-- **Responsive navigation** — a sticky, horizontally scrollable pill bar on mobile and tablet.
-- **Dark / light theme toggle** — defaults to dark with emerald accents.
-- **Single source of content** — everything on the site comes from [`lib/content.ts`](lib/content.ts).
-- **Graceful optionals** — no photo shows your initials; no phone or resume simply hides those elements.
-- **Smooth animations** — section transitions and staggered entrances via Framer Motion.
-- **Static export** — builds to `dist/` for CDN-friendly hosting.
+- **Dashboard layout** - navigation cards on the left switch the detail panel in the centre (desktop).
+- **Responsive navigation** - a sticky, horizontally scrollable pill bar on mobile and tablet.
+- **Dark / light theme toggle** - defaults to dark with emerald accents.
+- **Single source of content** - everything on the site comes from [`lib/content.ts`](lib/content.ts).
+- **Graceful optionals** - no photo shows your initials; no phone or resume simply hides those elements.
+- **Smooth animations** - section transitions and staggered entrances via Framer Motion.
+- **Static export** - builds to `dist/` for CDN-friendly hosting.
 
 ---
 
@@ -56,7 +56,7 @@ The static site is exported to `dist/` (git-ignored; CI rebuilds it on every pus
 
 ## Making it yours
 
-Almost everything lives in one file — **[`lib/content.ts`](lib/content.ts)**. Search it for `TODO` and replace each placeholder:
+Almost everything lives in one file - **[`lib/content.ts`](lib/content.ts)**. Search it for `TODO` and replace each placeholder:
 
 | What | Where |
 | --- | --- |
@@ -70,7 +70,7 @@ Almost everything lives in one file — **[`lib/content.ts`](lib/content.ts)**. 
 | "Beyond the Code" cards | `hobbies` |
 | Sidebar card subtitles | `sectionCopy` |
 
-Optional assets — drop the file in `public/` and reference it by filename:
+Optional assets - drop the file in `public/` and reference it by filename:
 
 - **Photo:** set `profile.headshot` (e.g. `"headshot.png"`). Leave `""` to show your initials instead.
 - **Resume:** set `profile.resume` (e.g. `"Gurvinder_Singh_Resume.pdf"`). Leave `""` to hide the download button.

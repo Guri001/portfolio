@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: `${profile.name} | ${profile.role}`,
-  description: `Portfolio of ${profile.name} — ${profile.role}. ${profile.tagline}`,
+  description: `Portfolio of ${profile.name} - ${profile.role}. ${profile.tagline}`,
   openGraph: {
     title: `${profile.name} | ${profile.role}`,
     description: profile.tagline,

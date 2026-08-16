@@ -1,15 +1,15 @@
 // ---------------------------------------------------------------------------
 // All content for the site lives in this file. Edit here, nowhere else.
-// Anything marked TODO is a placeholder — replace it with your own details.
+// Anything marked TODO is a placeholder - replace it with your own details.
 // ---------------------------------------------------------------------------
 
 export const profile = {
   name: "Gurvinder Singh",
-  // Short label used for the header logo (usually your first name).
-  shortName: "Gurvinder",
-  role: "Software Engineer — Full-Stack Development",
+  // Label used for the header logo.
+  shortName: "Gurvinder Singh",
+  role: "Software Engineer - Full-Stack Development",
   tagline:
-    "Java, Python & React — scalable full-stack systems, from multi-service backends to fast, measurable frontends.",
+    "Java, Python & React - scalable full-stack systems, from multi-service backends to fast, measurable frontends.",
   location: "New Delhi, India",
   phone: "+91 8447282704", // leave "" to hide the phone number everywhere
   email: "gurvindersinghofc@gmail.com",
@@ -26,11 +26,11 @@ export const profile = {
 };
 
 export const summary = {
-  text: `I'm a Software Engineer with nearly three years of experience building scalable full-stack systems in Java, Python, and React. Most of my work has been replacing manual, error-prone workflows with automated, auditable pipelines — CRM and lead-processing systems that enterprise teams depend on every day.
+  text: `I'm a Software Engineer with nearly three years of experience building scalable full-stack systems in Java, Python, and React. Most of my work has been replacing manual, error-prone workflows with automated, auditable pipelines - CRM and lead-processing systems that enterprise teams depend on every day.
 
-I work comfortably across the stack and across services: a 12-service NestJS/RabbitMQ backend on PostgreSQL and Prisma, AI semantic search over pgvector and Gemini embeddings, and the Next.js/React frontends that sit in front of them. A lot of my value shows up in debugging the seams — cache invalidation bugs in a purchase flow, a missing embedding trigger in onboarding, gaps in an async moderation queue.
+I work comfortably across the stack and across services: a 12-service NestJS/RabbitMQ backend on PostgreSQL and Prisma, AI semantic search over pgvector and Gemini embeddings, and the Next.js/React frontends that sit in front of them. A lot of my value shows up in debugging the seams - cache invalidation bugs in a purchase flow, a missing embedding trigger in onboarding, gaps in an async moderation queue.
 
-I lean hard on AI-assisted development (Cursor, Claude Code, Copilot) to move faster without giving up rigour, and I care about numbers I can point at: Core Web Vitals from 30–40 to 80+, lead response time down 40%, 600+ pages generated from a single template. Outside of shipping, I'm a competitive programmer — LeetCode Knight, top 3.65%.`,
+I lean hard on AI-assisted development (Cursor, Claude Code, Copilot) to move faster without giving up rigour, and I care about numbers I can point at: Core Web Vitals from 30–40 to 80+, lead response time down 40%, 600+ pages generated from a single template. Outside of shipping, I'm a competitive programmer - LeetCode Knight, top 3.65%.`,
   // Four headline numbers shown as cards under the summary.
   highlights: [
     { metric: "80+", label: "Core Web Vitals, up from 30–40" },
@@ -45,10 +45,10 @@ export const experiences = [
     company: "Vegavid Technologies",
     role: "Software Development Engineer",
     duration: "Jun 2026 – Present",
-    location: "India",
+    location: "Noida, India",
     projects: [
       {
-        title: "AIGAGA (IQ3D) — 3D Content & Marketplace Platform",
+        title: "AIGAGA (IQ3D) - 3D Content & Marketplace Platform",
         description:
           "Built features across a 12-service NestJS/RabbitMQ backend and a Next.js/React frontend, covering universe purchasing, credit-based commerce, and AI semantic search.",
         tech: [
@@ -87,7 +87,7 @@ export const experiences = [
     location: "New Delhi, India",
     projects: [
       {
-        title: "Clove Dental & Whistle — Full-Stack Delivery",
+        title: "Clove Dental & Whistle - Full-Stack Delivery",
         description:
           "Led full-stack development for two enterprise clients: real-time lead processing, CRM integration, SEO automation, and high-performance landing pages.",
         tech: ["React", "Next.js", "Node.js", "SEO", "Performance"],
@@ -100,7 +100,7 @@ export const experiences = [
       {
         title: "Patient / Lead Relationship Management (PRM)",
         description:
-          "Developed a real-time PRM system that eliminated duplicate and stale lead assignment — previously a manual, error-prone process.",
+          "Developed a real-time PRM system that eliminated duplicate and stale lead assignment - previously a manual, error-prone process.",
         tech: ["Node.js", "React", "MySQL", "OTP Verification"],
         outcomes: [
           "OTP verification and time-gap validation on every assignment",
@@ -146,11 +146,11 @@ export const projects = [
     title: "Smart AI Board",
     subtitle: "Collaborative AI Whiteboard",
     description:
-      "A real-time collaborative whiteboard built to survive horizontal scaling — the interesting problems were state recovery and decoupling WebSocket memory from any single node.",
+      "A real-time collaborative whiteboard built to survive horizontal scaling - the interesting problems were state recovery and decoupling WebSocket memory from any single node.",
     tech: ["React", "Node.js", "MongoDB", "Socket.IO", "Redis"],
     highlights: [
       "Redis Pub/Sub layer decouples WebSocket memory, enabling fault-tolerant cursor sync and 400%+ horizontal scalability",
-      "Event Sourcing schema in MongoDB powers a “Time Machine” scrubber — 85% smaller REST payloads with O(1) state recovery",
+      "Event Sourcing schema in MongoDB powers a “Time Machine” scrubber - 85% smaller REST payloads with O(1) state recovery",
       "Math-based shape recognition converts raw brush coordinates into SVG primitives in under 10ms",
     ],
     live: "https://smart-ai-board.vercel.app/",
@@ -234,7 +234,7 @@ export const education = {
 };
 
 export const achievements = [
-  "LeetCode Knight — top 3.65% globally, with 1,589 problems solved, a 112-day max streak and 355 active days in the past year",
+  "LeetCode Knight - top 3.65% globally, with 1,589 problems solved, a 112-day max streak and 355 active days in the past year",
   "Global Rank 98 in LeetCode Weekly Contest 401",
   "Rank 6 in CodeStudio Beginner Contest 32",
   "Lifted Core Web Vitals from 30–40 to 80+ through React optimization, pre-rendering and full-stack performance engineering",
@@ -242,40 +242,51 @@ export const achievements = [
   "Cut lead response time by 40% with a custom CRM built on optimized APIs and database design",
 ];
 
+/** Icon names the Beyond the Code section knows how to render. */
+export type HobbyIcon =
+  | "sketch"
+  | "travel"
+  | "music"
+  | "guitar"
+  | "audio"
+  | "feather"
+  | "book"
+  | "utensils"
+  | "camera"
+  | "coffee"
+  | "fitness"
+  | "gaming";
+
+export type HobbyExtra = {
+  title: string;
+  description: string;
+  icon: HobbyIcon;
+};
+
 export const hobbies = {
   primary: {
-    title: "TODO: Your main interest",
-    description: "TODO: A couple of sentences on why it matters to you.",
-    tags: ["TODO"],
+    icon: "sketch" as HobbyIcon,
+    title: "Sketching",
+    description:
+      "Give me a pencil and twenty quiet minutes and I'll disappear into a page. Sketching is the one place I'm allowed to get it wrong on the first pass, which is probably why it keeps me sane between sprints.",
+    tags: ["Pencil", "Ink", "Doodles", "Perspective", "Analog Undo: none"],
     link: "", // leave "" to hide the button
     linkLabel: "",
   },
   secondary: {
-    title: "TODO: Another interest",
-    description: "TODO: A couple of sentences.",
-    // Names shown in the little "On Repeat" style panel.
-    artists: ["TODO"],
+    icon: "travel" as HobbyIcon,
+    title: "Travelling",
+    description:
+      "New city, no itinerary, terrible sense of direction - that's the ideal weekend. I collect routes the way other people collect souvenirs, and I've yet to meet a train window I didn't like.",
+    tags: ["Road trips", "Mountains", "Street food", "Window seats"],
+    // Small animated panel under the description. Set to null to hide it.
+    panel: { label: "Always planning the next one" },
     link: "",
     linkLabel: "",
   },
-  // Three small cards at the bottom of the section.
-  extras: [
-    {
-      title: "TODO: Interest",
-      description: "TODO: One line.",
-      icon: "feather" as const,
-    },
-    {
-      title: "TODO: Interest",
-      description: "TODO: One line.",
-      icon: "book" as const,
-    },
-    {
-      title: "TODO: Interest",
-      description: "TODO: One line.",
-      icon: "utensils" as const,
-    },
-  ],
+  // Optional small cards under the two main ones. Leave [] to hide the row.
+  // `icon` accepts any name in the HobbyIcon union above.
+  extras: [] as HobbyExtra[],
 };
 
 // `subtitle` shows on the navigation card (desktop sidebar); `intro` shows

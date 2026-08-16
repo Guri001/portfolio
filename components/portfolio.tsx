@@ -122,7 +122,7 @@ export function Portfolio() {
           </div>
         </nav>
 
-        {/* Left sidebar navigation — desktop only */}
+        {/* Left sidebar navigation - desktop only */}
         <aside className="hidden lg:sticky lg:top-24 lg:block lg:h-fit lg:w-[380px] lg:shrink-0">
           <div className="flex flex-col gap-4">
             {sections.map((section, index) => (

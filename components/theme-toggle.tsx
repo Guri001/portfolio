@@ -13,7 +13,7 @@ export function ThemeToggle() {
       className="rounded-full p-2 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
     >
       {/* Which icon shows is driven by the `dark` class on <html>, so the
-          markup is identical on server and client — no hydration guard needed. */}
+          markup is identical on server and client - no hydration guard needed. */}
       <Sun className="hidden h-5 w-5 dark:block" />
       <Moon className="h-5 w-5 dark:hidden" />
     </button>
